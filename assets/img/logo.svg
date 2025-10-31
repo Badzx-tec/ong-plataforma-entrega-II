@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" role="img" aria-labelledby="t d">
+  <title id="t">Logo Plataforma ONG</title>
+  <desc id="d">Marca textual simples com ícone</desc>
+  <rect width="180" height="40" rx="8" fill="#0b3d2e"/>
+  <text x="50" y="26" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">Plataforma ONG</text>
+  <circle cx="22" cy="20" r="8" fill="#10b981"/>
+</svg>

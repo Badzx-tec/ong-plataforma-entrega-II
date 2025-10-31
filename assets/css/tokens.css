@@ -1,0 +1,51 @@
+/* TOKENS — Design System (cores, tipografia, espaçamento) */
+:root{
+  /* Paleta (>= 8 cores) */
+  --brand-50:#ecfdf5; --brand-100:#d1fae5; --brand-200:#a7f3d0; --brand-300:#6ee7b7;
+  --brand-400:#34d399; --brand-500:#10b981; --brand-600:#059669; --brand-700:#047857;
+  --accent-500:#6366f1; --accent-600:#4f46e5;
+  --danger-500:#ef4444; --warning-500:#f59e0b; --success-500:#22c55e; --info-500:#0ea5e9;
+  --neutral-50:#f9fafb; --neutral-100:#f3f4f6; --neutral-200:#e5e7eb; --neutral-300:#d1d5db;
+  --neutral-600:#4b5563; --neutral-700:#374151; --neutral-800:#1f2937; --neutral-900:#111827;
+
+  --bg: var(--neutral-900);
+  --surface: var(--neutral-800);
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --focus: var(--accent-500);
+  --ring: color-mix(in srgb, var(--focus) 60%, transparent);
+
+  /* Tipografia (>=5 tamanhos) */
+  --fs-2xs: .75rem;   /* 12px */
+  --fs-xs:  .8125rem; /* 13px */
+  --fs-sm:  .875rem;  /* 14px */
+  --fs-md:  1rem;     /* 16px */
+  --fs-lg:  1.125rem; /* 18px */
+  --fs-xl:  1.25rem;  /* 20px */
+  --fs-2xl: 1.5rem;   /* 24px */
+  --fs-3xl: 1.875rem; /* 30px */
+  --fs-4xl: 2.25rem;  /* 36px */
+
+  /* Espaçamento modular (8,16,24,32,48,64) */
+  --space-1: .5rem;   /* 8 */
+  --space-2: 1rem;    /* 16 */
+  --space-3: 1.5rem;  /* 24 */
+  --space-4: 2rem;    /* 32 */
+  --space-5: 3rem;    /* 48 */
+  --space-6: 4rem;    /* 64 */
+
+  --radius-sm:.5rem; --radius-md:.75rem; --radius-lg:1rem; --radius-xl:1.25rem;
+
+  /* Container */
+  --maxw: 1200px;
+
+  color-scheme: dark light;
+}
+
+/* Breakpoints (>=5): xs(360), sm(480), md(680), lg(960), xl(1200), 2xl(1440) */
+@custom-media --xs (min-width: 360px);
+@custom-media --sm (min-width: 480px);
+@custom-media --md (min-width: 680px);
+@custom-media --lg (min-width: 960px);
+@custom-media --xl (min-width: 1200px);
+@custom-media --xxl (min-width: 1440px);

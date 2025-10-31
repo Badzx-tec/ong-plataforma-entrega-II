@@ -1,0 +1,5 @@
+/* UTILITÁRIOS de tipografia e spacing */
+.h1{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;margin:0 0 .5rem}
+.h2{font-size:clamp(1.3rem,2.2vw,1.8rem);font-weight:700;margin:1rem 0 .5rem}
+.lead{color:var(--muted);font-size:var(--fs-lg);max-width:65ch}
+.center{text-align:center}
