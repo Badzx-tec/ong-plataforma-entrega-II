@@ -31,6 +31,14 @@
   #nav-menu{display:flex!important}
 }
 
+/* Theme toggle */
+.theme-toggle{display:inline-flex;align-items:center;gap:.5rem;background:transparent;border:1px solid var(--neutral-800);color:#e5e7eb;
+  padding:.5rem;border-radius:.6rem;cursor:pointer}
+.theme-toggle svg{width:20px;height:20px}
+@media (min-width:960px){
+  .theme-toggle{margin-left:auto;margin-right:.5rem}
+}
+
 /* Botões */
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.6rem .9rem;border-radius:.75rem;border:1px solid var(--neutral-700);
   background:var(--brand-700);color:#eafff5;font-weight:600;cursor:pointer;text-decoration:none}

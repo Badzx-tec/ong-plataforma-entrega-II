@@ -8,10 +8,11 @@
   --neutral-50:#f9fafb; --neutral-100:#f3f4f6; --neutral-200:#e5e7eb; --neutral-300:#d1d5db;
   --neutral-600:#4b5563; --neutral-700:#374151; --neutral-800:#1f2937; --neutral-900:#111827;
 
-  --bg: var(--neutral-900);
-  --surface: var(--neutral-800);
-  --text: #e5e7eb;
-  --muted: #9ca3af;
+  /* Light mode defaults */
+  --bg: #ffffff;
+  --surface: var(--neutral-50);
+  --text: var(--neutral-900);
+  --muted: var(--neutral-600);
   --focus: var(--accent-500);
   --ring: color-mix(in srgb, var(--focus) 60%, transparent);
 
@@ -39,7 +40,28 @@
   /* Container */
   --maxw: 1200px;
 
-  color-scheme: dark light;
+  color-scheme: light dark;
+}
+
+/* Dark mode */
+.dark{
+  --bg: var(--neutral-900);
+  --surface: var(--neutral-800);
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+}
+
+/* High contrast mode */
+.high-contrast{
+  --bg: #000000;
+  --surface: #000000;
+  --text: #ffffff;
+  --muted: #ffffff;
+  --neutral-800: #000000;
+  --neutral-700: #ffffff;
+  --neutral-50: #000000;
+  --brand-700: #ffffff;
+  --focus: #ffff00;
 }
 
 /* Breakpoints (>=5): xs(360), sm(480), md(680), lg(960), xl(1200), 2xl(1440) */

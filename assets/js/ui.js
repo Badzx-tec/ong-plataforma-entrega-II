@@ -11,6 +11,26 @@ function showToast(message, timeout=3000){
   setTimeout(() => { t.remove(); }, timeout);
 }
 
+// Theme toggle
+function toggleTheme(){
+  const body = document.body;
+  const isDark = body.classList.contains('dark');
+  body.classList.toggle('dark', !isDark);
+  localStorage.setItem('theme', !isDark ? 'dark' : 'light');
+  // Update button aria-label
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.setAttribute('aria-label', `Alternar tema (${!isDark ? 'escuro' : 'claro'})`);
+}
+
+// Load theme from localStorage
+document.addEventListener('DOMContentLoaded', () => {
+  const savedTheme = localStorage.getItem('theme');
+  if (savedTheme === 'dark') document.body.classList.add('dark');
+  // Attach toggle
+  const btn = document.getElementById('theme-toggle');
+  if (btn) btn.addEventListener('click', toggleTheme);
+});
+
 // Modais
 function openModal(id){
   const backdrop = document.getElementById(id);
