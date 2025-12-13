@@ -22,7 +22,8 @@ function maskPhone(value){
   return v.trim();
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+// Expose an init function so SPA router can re-run mask wiring after dynamic page loads
+window.initMasks = function initMasks(){
   const cpf = document.getElementById('cpf');
   const cep = document.getElementById('cep');
   const tel = document.getElementById('telefone');
@@ -41,4 +42,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (out){ out.textContent = el.validity.valid ? '' : el.validationMessage; }
     });
   });
+};
+
+document.addEventListener('DOMContentLoaded', () => {
+  try { window.initMasks(); } catch(e){/* ignore */}
 });
